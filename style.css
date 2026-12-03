@@ -1,0 +1,82 @@
+body {
+  background-color: #0b0b0b;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header, footer {
+  background: #00ff88;
+  color: #111;
+  text-align: center;
+  padding: 10px 0;
+  font-weight: bold;
+}
+
+main {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+button {
+  background-color: #00ff88;
+  color: #111;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background-color: #00cc66;
+}
+
+#uploadSection input[type="file"] {
+  margin-top: 10px;
+  background: #222;
+  color: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #00ff88;
+}
+
+#video, #canvas {
+  display: none;
+  margin-top: 15px;
+  border-radius: 10px;
+  width: 95%;
+  max-width: 600px;
+  height: auto;
+}
+
+#results {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #00ff88;
+}
+
+@media (max-width: 600px) {
+  button {
+    width: 90%;
+    font-size: 18px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+}
